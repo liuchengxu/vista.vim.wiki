@@ -1,0 +1,8 @@
+#### Sidebar doesn't open when using coc as the default executive
+
+`:Vista coc` relys on the API of coc.nvim `CocActionAsync('documentSymbols')`. There are some reasons that this API returns `v:null`:
+
+- Your didn't setup the LSP environmennt properly.
+- The related language server is slow and takes a lot of time to response.
+
+If `CocAction('documentSymbols')` returns `v:null`, vista.vim will not continue to show the results, so the sidebar won't open. This behaviour can be improved to show some more friendly prompts instead of doning nothing, feel free to open up a PR for that.
