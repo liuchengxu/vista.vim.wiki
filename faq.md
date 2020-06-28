@@ -11,4 +11,4 @@ The suggestion is to use `ctags` as the default executive since it normally runs
 
 #### No display of public/private signs
 
-Only ctags executive has this support, the LSP executives doesn't have this kind of info.
+Only ctags executive has this support, the LSP executives don't have this kind of info.
