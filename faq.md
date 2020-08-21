@@ -12,3 +12,7 @@ The suggestion is to use `ctags` as the default executive since it normally runs
 #### No display of public/private signs
 
 Only ctags executive has this support, the LSP executives don't have this kind of info.
+
+#### tree view
+
+Currently only the `ctags` and `coc` executive supports the tree view tags, otherwise the symbols will be organized by the type. Ensure you are using these two executive if you want the tree view.
